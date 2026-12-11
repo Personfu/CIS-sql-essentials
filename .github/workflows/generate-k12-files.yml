@@ -3,6 +3,9 @@ name: Generate K12 Files
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   generate:
     runs-on: ubuntu-latest

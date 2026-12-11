@@ -5,6 +5,9 @@ name: <img> Locator
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   # This job contains a job called "scan"
   scan:

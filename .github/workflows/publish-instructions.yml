@@ -8,6 +8,9 @@ on:
       - template
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   deploy:
     if: github.event.pull_request.merged == true
