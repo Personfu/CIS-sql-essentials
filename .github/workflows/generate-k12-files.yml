@@ -35,7 +35,7 @@ jobs:
         run: zip -r k-12.zip k-12
 
       - name: Upload k-12.zip file as an artifact
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v4
         with:
           name: ${{ github.event.repository.name }}_k12
           path: k-12.zip

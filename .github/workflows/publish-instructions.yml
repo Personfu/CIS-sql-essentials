@@ -41,7 +41,6 @@ jobs:
         run: |
           lftp -u "${{ secrets.SFTP_USERNAME }},${{ secrets.SFTP_PASSWORD }}" sftp://${{ secrets.SFTP_HOST }} << EOF
             set sftp:auto-confirm yes
-            set ssl:verify-certificate no
 
             mkdir -p "${{ secrets.SFTP_TARGET_DIR }}"
             cd "${{ secrets.SFTP_TARGET_DIR }}"

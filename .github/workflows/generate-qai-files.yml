@@ -13,7 +13,7 @@ jobs:
     # Copy the entire directory structure to a single folder.
     # Step through the copied repo and remove all files except the starter and solution files
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
         with:
           ref: main
 

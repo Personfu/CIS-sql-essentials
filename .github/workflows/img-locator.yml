@@ -14,7 +14,7 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
 
       # Step to count total number of <img> tags
       - name: Count total number of <img> tags
@@ -71,7 +71,7 @@ jobs:
       #     cat images.csv
 
       - name: Upload CSV file as an artifact
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v4
         with:
           name: sql-essentials-for-the-real-world-csv
           path: images.csv
